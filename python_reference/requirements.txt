@@ -1,0 +1,11 @@
+# Core dependencies
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+
+# For Ollama integration
+requests>=2.31.0
+
+# For PDF text extraction (optional - choose one)
+PyPDF2>=3.0.0
+# pdfplumber>=0.10.0  # Uncomment if you prefer pdfplumber
+
